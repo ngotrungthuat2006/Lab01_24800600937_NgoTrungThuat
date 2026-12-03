@@ -6,16 +6,16 @@ namespace Bai02_CTQuanLySv
 {
     internal class Student
     {
-        private string Maso { get; set; }
-        private string Hoten { get; set; }
-        private string Khoa { get; set; }
-        private float DiemTB { get; set; }
-        private string SDT { get; set; }
+       public string Maso { get; set; }
+        public string HoTen { get; set; }
+        public string Khoa { get; set; }
+        public double DiemTB { get; set; }
+        public  string SDT { get; set; }
 
-        public Student(string maso, string hoten, string khoa, float diemTB, string sDT)
+        public Student(string maso, string hoten, string khoa, double diemTB, string sDT)
         {
             Maso = maso;
-            Hoten = hoten;
+            HoTen = hoten;
             Khoa = khoa;
             DiemTB = diemTB;
             SDT = sDT;
@@ -23,7 +23,7 @@ namespace Bai02_CTQuanLySv
 
         public override string ToString()
         {
-            return $"Maso: {Maso}, Hoten: {Hoten}, Khoa: {Khoa}, DiemTB: {DiemTB}, SDT: {SDT}";
+            return $"Maso: {Maso}, Hoten: {HoTen}, Khoa: {Khoa}, DiemTB: {DiemTB}, SDT: {SDT}";
         }
     }
 }
